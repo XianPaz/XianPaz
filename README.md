@@ -4,9 +4,8 @@
 
 ``` lisp
 (make-instance 'about
-  :working-on "as a Delivery Manager"
+  :working-on "as a COO"
   :working-at "CoinFabrik"
-  :learning '(solidity)
   :hobbies '("Mountain bike", "Tae-Kwon-Do", "Movies"))
 ```
 
